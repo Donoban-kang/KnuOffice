@@ -10,6 +10,8 @@ KnuOffice는 워드, 엑셀, 파워포인트, PDF, 한글(HWP·HWPX), 마크다�
 
 ## 설치
 
+인쇄해서 나눠 줄 수 있는 [한 장짜리 설치 안내(PDF)](2026-12-28-KnuOffice-설치안내.pdf)도 있습니다.
+
 64비트(x64) Windows 10과 11용입니다.
 
 1. 이전 버전이 있으면 Windows 설정 → 앱에서 KnuOffice를 먼저 제거합니다.
